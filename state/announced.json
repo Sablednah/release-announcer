@@ -1,4 +1,12 @@
 {
+ "notes": {
+  "8ae64c5d645e": {
+   "facebook": "https://www.facebook.com/662163423848348_1679054744005975",
+   "link": "https://sablecraft.co.uk/opinionator/",
+   "text": "New on the site: Official or Opinion? - a quick animal-name quiz for your browser. Some animals have names that sound like reviews. Is that its real name, or just somebody's opinion? Ten animals a round, then dare a friend to beat your score.",
+   "when": "2026-11-30"
+  }
+ },
  "releases": {
   "Sablednah/Cast@v1.0.0": {
    "seeded": true
