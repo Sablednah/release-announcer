@@ -74,6 +74,17 @@ Every Instagram post needs a picture: each project in `projects.json` has an `im
    `https://graph.threads.net/v1.0/me?fields=id,username&access_token=<TOKEN>`: it should answer your username.
 4. Secret `THREADS_TOKEN`. (`THREADS_USER_ID` is optional; it defaults to your own account.)
 
+## Discord
+
+A channel webhook: no app, no token to refresh.
+
+1. In the server: the channel (`#announcements`) → **Edit channel → Integrations → Webhooks → New webhook**, then
+   **Copy webhook URL**.
+2. Secret `DISCORD_WEBHOOK_URL`: that URL. Anyone holding it can post in the channel, so it is a secret, and
+   `announce.py` keeps it out of error messages because `state/announced.json` is public.
+
+A Discord post is the headline, the link, and a "Release notes" link to the GitHub release; hashtags are left off.
+
 ## Keeping the 60-day tokens alive
 
 The **Refresh tokens** workflow renews the Threads and Instagram tokens on the 1st of each month and saves them back

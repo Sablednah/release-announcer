@@ -1,7 +1,7 @@
 # Release Announcer
 
 Posts every new GitHub release of the projects in `projects.json` to Bluesky, Mastodon, Tumblr, a Facebook Page,
-Instagram and Threads, and opens a ready-to-paste issue for Ko-fi. All the keys live here, once; the projects
+Instagram, Threads and the SableCraft Discord's `#announcements` channel, and opens a ready-to-paste issue for Ko-fi. All the keys live here, once; the projects
 themselves need nothing.
 
 Every half hour **Announce releases** reads each project's releases. A release not yet in `state/announced.json` is

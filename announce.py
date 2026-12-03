@@ -15,8 +15,8 @@ credentials. Standard library only, so it runs on any GitHub runner with no inst
                                                          set the Facebook Page's profile picture and cover
     announce.py refresh OUTFILE                          refresh the 60-day Threads/Instagram tokens into OUTFILE
 
-Networks: Bluesky, Mastodon, Tumblr, Facebook Page, Instagram, Threads. (X charges per post, so it is left out.) A network without credentials is
-skipped. Ko-fi has no posting API: the workflow opens an issue with a ready-to-paste post instead.
+Networks: Bluesky, Mastodon, Tumblr, Facebook Page, Instagram, Threads, and a Discord channel (by webhook). (X charges per
+post, so it is left out.) A network without credentials is skipped. Ko-fi has no posting API: the workflow opens an issue with a ready-to-paste post instead.
 
 A release body can steer its own announcement with an HTML comment (invisible on GitHub):
     <!-- announce: Custom text for the post -->      replaces the headline
@@ -30,7 +30,7 @@ STATE = os.path.join(HERE, "state", "announced.json")
 PROJECTS = os.path.join(HERE, "projects.json")
 UA = "release-announcer/1.0"
 MAX_ATTEMPTS = 3          # a network that fails this many runs in a row is given up on (and reported)
-NETWORKS = ["bluesky", "mastodon", "tumblr", "facebook", "instagram", "threads"]
+NETWORKS = ["bluesky", "mastodon", "tumblr", "facebook", "instagram", "threads", "discord"]
 
 
 def env(name, default=""):
@@ -303,8 +303,33 @@ def threads(post, dry):
     return f"threads post {pid}"
 
 
+def _discord_http(method, hook, suffix="", **kw):
+    """The webhook URL is its own password, and the state file is public: keep it out of every error message."""
+    try:
+        return http(method, hook + suffix, **kw)
+    except HttpError as e:
+        raise HttpError(str(e).replace(hook, "<discord webhook>")) from None
+
+
+def discord(post, dry):
+    hook = env("DISCORD_WEBHOOK_URL").rstrip("/")
+    if not hook:
+        if not dry:
+            return None
+        print("  (no credentials yet: preview only)")
+    text = compose({**post, "hashtags": []}, 1800)           # hashtags mean nothing in a Discord channel
+    if post["release_url"] and post["release_url"] != post["link"]:
+        text += f"\nRelease notes: <{post['release_url']}>"   # <> = no second link preview
+    if dry:
+        print(f"  [discord] {len(text)} chars\n{indent(text)}")
+        return "dry-run"
+    r = _discord_http("POST", hook, "?wait=true", json_body={"content": text, "allowed_mentions": {"parse": []}})
+    guild = _discord_http("GET", hook).get("guild_id")
+    return f"https://discord.com/channels/{guild}/{r['channel_id']}/{r['id']}" if guild and r.get("id") else True
+
+
 POSTERS = {"bluesky": bluesky, "mastodon": mastodon, "tumblr": tumblr, "facebook": facebook,
-           "instagram": instagram, "threads": threads}
+           "instagram": instagram, "threads": threads, "discord": discord}
 
 
 def indent(t):
@@ -426,6 +451,9 @@ def cmd_check(dry, seed_only=False):
                 st["releases"][rk] = {"skip": True}
                 continue
             fresh = not rec
+            if not fresh:                            # a network added since this release went out gets no back catalogue
+                for n in post["networks"]:
+                    rec.setdefault(n, "skipped: network added later")
             gave_up = announce(post, rec, dry)
             if not dry:
                 st["releases"][rk] = rec
@@ -705,9 +733,16 @@ def cmd_verify():
         r = http("GET", f"https://graph.threads.net/v1.0/me?fields=id,username&access_token={tok}")
         return f"@{r['username']}"
 
+    def dc():
+        hook = env("DISCORD_WEBHOOK_URL").rstrip("/")
+        if not hook:
+            return "(not set up)"
+        r = _discord_http("GET", hook)
+        return f"webhook '{r.get('name')}' in channel {r.get('channel_id')}"
+
     print("Checking credentials (nothing is posted):")
     for name, fn in (("bluesky", bs), ("mastodon", ma), ("tumblr", tu), ("facebook", fb), ("instagram", ig),
-                     ("threads", th)):
+                     ("threads", th), ("discord", dc)):
         check(name, fn)
     print("SECRETS_PAT (for the monthly token refresh):", "set" if env("SECRETS_PAT") else "NOT SET")
     if bad:

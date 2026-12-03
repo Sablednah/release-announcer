@@ -21,7 +21,7 @@ on:
         type: boolean
         default: true
       only:
-        description: 'Only these networks, comma-separated (bluesky,mastodon,tumblr,facebook,instagram,threads)'
+        description: 'Only these networks, comma-separated (bluesky,mastodon,tumblr,facebook,instagram,threads,discord)'
         required: false
       text:
         description: 'Custom post text (replaces the headline)'
@@ -65,6 +65,7 @@ jobs:
           THREADS_USER_ID: ${{ vars.THREADS_USER_ID }}
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
           META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           LIVE: ${{ vars.ANNOUNCE_LIVE }}
           EVENT: ${{ github.event_name }}
           DRY: ${{ inputs.dry_run }}
