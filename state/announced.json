@@ -1,595 +1,604 @@
 {
- "notes": {
-  "8ae64c5d645e": {
-   "facebook": "https://www.facebook.com/662163423848348_1679054744005975",
-   "link": "https://sablecraft.co.uk/opinionator/",
-   "text": "New on the site: Official or Opinion? - a quick animal-name quiz for your browser. Some animals have names that sound like reviews. Is that its real name, or just somebody's opinion? Ten animals a round, then dare a friend to beat your score.",
-   "when": "2026-11-30"
-  }
- },
- "releases": {
-  "Sablednah/Cast@v1.0.0": {
-   "seeded": true
-  },
-  "Sablednah/Cast@v1.1.0": {
-   "seeded": true
-  },
-  "Sablednah/Cast@v1.1.1": {
-   "seeded": true
-  },
-  "Sablednah/Cast@v1.2.0": {
-   "seeded": true
-  },
-  "Sablednah/Cast@v1.2.1": {
-   "seeded": true
-  },
-  "Sablednah/Cast@v1.2.2": {
-   "seeded": true
-  },
-  "Sablednah/Cast@v1.2.3": {
-   "seeded": true
-  },
-  "Sablednah/Cast@v1.2.4": {
-   "seeded": true
-  },
-  "Sablednah/ChatFilter-ReForged@v3.0.0": {
-   "seeded": true
-  },
-  "Sablednah/Chronicler@v1.0.0": {
-   "seeded": true
-  },
-  "Sablednah/Chronicler@v1.0.1": {
-   "seeded": true
-  },
-  "Sablednah/Chronicler@v1.1.0": {
-   "seeded": true
-  },
-  "Sablednah/Chronicler@v1.2.0": {
-   "seeded": true
-  },
-  "Sablednah/Chronicler@v1.2.1": {
-   "seeded": true
-  },
-  "Sablednah/Chronicler@v1.3.0": {
-   "seeded": true
-  },
-  "Sablednah/Chronicler@v1.3.1": {
-   "seeded": true
-  },
-  "Sablednah/Chronicler@v1.3.2": {
-   "seeded": true
-  },
-  "Sablednah/Chronicler@v1.3.3": {
-   "seeded": true
-  },
-  "Sablednah/Chronicler@v1.3.4": {
-   "seeded": true
-  },
-  "Sablednah/Chronicler@v1.3.5": {
-   "seeded": true
-  },
-  "Sablednah/Chronicler@v1.3.6": {
-   "seeded": true
-  },
-  "Sablednah/Chronicler@v1.3.7": {
-   "seeded": true
-  },
-  "Sablednah/Chronicler@v1.3.8": {
-   "seeded": true
-  },
-  "Sablednah/Chronicler@v1.3.9": {
-   "seeded": true
-  },
-  "Sablednah/Chronicler@v1.4.0": {
-   "seeded": true
-  },
-  "Sablednah/Chronicler@v1.5.0": {
-   "seeded": true
-  },
-  "Sablednah/Chronicler@v1.5.1": {
-   "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n2tpfrynga2i",
-   "discord": "skipped: network added later",
-   "facebook": "https://www.facebook.com/662163423848348_1669642241613892",
-   "instagram": "instagram media 18103000682560615",
-   "mastodon": "https://dice.camp/@SableDnah/117655792107458098",
-   "threads": "threads post 18112677395096656",
-   "tumblr": "https://sablednah.tumblr.com/post/833916674297184256"
-  },
-  "Sablednah/Chronicler@v1.6.0": {
-   "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n2yuhrpb3i2i",
-   "discord": "skipped: network added later",
-   "facebook": "https://www.facebook.com/662163423848348_1671903964721053",
-   "instagram": "instagram media 18150569950571277",
-   "mastodon": "https://dice.camp/@SableDnah/117667407329263442",
-   "threads": "threads post 17962422201275383",
-   "tumblr": "https://sablednah.tumblr.com/post/834102517665333248"
-  },
-  "Sablednah/CityWorld-Compass@v1.0.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-Cyberpunk@v1.0.0": {
-   "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n44mnwxc5z2l",
-   "discord": "https://discord.com/channels/1578066681471696926/1578072453492637887/1579660213550850154",
-   "facebook": "https://www.facebook.com/662163423848348_1687888636455919",
-   "instagram": "instagram media 18579291427079460",
-   "mastodon": "https://dice.camp/@SableDnah/117747922758891345",
-   "threads": "threads post 17952408357067798",
-   "tumblr": "https://sablednah.tumblr.com/post/835390765125566464"
-  },
-  "Sablednah/CityWorld-ReForged@all-vanilla-structures-1.0.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@lootlinker-1.0.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@neutral-palette-1.0.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v5.17.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v5.18.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v5.19.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v5.19.1": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.0.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.1.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.1.1": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.10.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.11.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.12.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.13.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.13.1": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.14.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.2.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.3.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.4.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.4.1": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.5.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.6.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.7.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.8.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.8.1": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.8.2": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v6.9.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v7.0.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v7.1.0": {
-   "seeded": true
-  },
-  "Sablednah/CityWorld-ReForged@v7.2.0": {
-   "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n2mkimdq2r2a",
-   "discord": "skipped: network added later",
-   "facebook": "https://www.facebook.com/662163423848348_1666629348581848",
-   "instagram": "instagram media 18113410037612104",
-   "mastodon": "https://dice.camp/@SableDnah/117639684875298347",
-   "threads": "threads post 18000721904828308",
-   "tumblr": "https://sablednah.tumblr.com/post/833658959047065600"
-  },
-  "Sablednah/CityWorld-ReForged@v7.2.1": {
-   "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n2tpepw5zz2r",
-   "discord": "skipped: network added later",
-   "facebook": "https://www.facebook.com/662163423848348_1669641698280613",
-   "instagram": "instagram media 18139699366637194",
-   "mastodon": "https://dice.camp/@SableDnah/117655789751284524",
-   "threads": "threads post 18170624449475721",
-   "tumblr": "https://sablednah.tumblr.com/post/833916636390146048"
-  },
-  "Sablednah/CityWorld-ReForged@v7.3.0": {
-   "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n2zsj2goq222",
-   "discord": "skipped: network added later",
-   "facebook": "https://www.facebook.com/662163423848348_1672270264684423",
-   "instagram": "instagram media 17926610481443940",
-   "mastodon": "https://dice.camp/@SableDnah/117669521164111965",
-   "threads": "threads post 17888229264511344",
-   "tumblr": "https://sablednah.tumblr.com/post/834136339033309184"
-  },
-  "Sablednah/CityWorld-ReForged@v7.3.1": {
-   "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n32wtfsu6b2f",
-   "discord": "skipped: network added later",
-   "facebook": "https://www.facebook.com/662163423848348_1672793961298720",
-   "instagram": "instagram media 17875245144647599",
-   "mastodon": "https://dice.camp/@SableDnah/117672077220364107",
-   "threads": "threads post 18135374224742895",
-   "tumblr": "https://sablednah.tumblr.com/post/834177235983466496"
-  },
-  "Sablednah/CityWorld-Zoo@v1.0.0": {
-   "seeded": true
-  },
-  "Sablednah/CrawlSpace@v0.1.0": {
-   "seeded": true
-  },
-  "Sablednah/CrawlSpace@v0.2.0": {
-   "seeded": true
-  },
-  "Sablednah/CrawlSpace@v1.0.0": {
-   "seeded": true
-  },
-  "Sablednah/CrawlSpace@v1.1.0": {
-   "seeded": true
-  },
-  "Sablednah/CrawlSpace@v1.2.0": {
-   "seeded": true
-  },
-  "Sablednah/CrawlSpace@v1.2.1": {
-   "seeded": true
-  },
-  "Sablednah/Diorama@v1.0.0": {
-   "seeded": true
-  },
-  "Sablednah/Diorama@v1.0.1": {
-   "seeded": true
-  },
-  "Sablednah/Diorama@v1.0.2": {
-   "seeded": true
-  },
-  "Sablednah/Factions-ReForged@v1.0.0": {
-   "seeded": true
-  },
-  "Sablednah/Factions-ReForged@v1.1.0": {
-   "seeded": true
-  },
-  "Sablednah/Factions-ReForged@v1.1.1": {
-   "seeded": true
-  },
-  "Sablednah/Factions-ReForged@v1.10.0": {
-   "seeded": true
-  },
-  "Sablednah/Factions-ReForged@v1.11.0": {
-   "seeded": true
-  },
-  "Sablednah/Factions-ReForged@v1.12.0": {
-   "seeded": true
-  },
-  "Sablednah/Factions-ReForged@v1.13.1": {
-   "seeded": true
-  },
-  "Sablednah/Factions-ReForged@v1.2.0": {
-   "seeded": true
-  },
-  "Sablednah/Factions-ReForged@v1.3.0": {
-   "seeded": true
-  },
-  "Sablednah/Factions-ReForged@v1.4.0": {
-   "seeded": true
-  },
-  "Sablednah/Factions-ReForged@v1.6.0": {
-   "seeded": true
-  },
-  "Sablednah/Factions-ReForged@v1.7.0": {
-   "seeded": true
-  },
-  "Sablednah/Factions-ReForged@v1.8.0": {
-   "seeded": true
-  },
-  "Sablednah/Factions-ReForged@v1.9.0": {
-   "seeded": true
-  },
-  "Sablednah/Factions-ReForged@v1.9.1": {
-   "seeded": true
-  },
-  "Sablednah/Factions-ReForged@v1.9.2": {
-   "seeded": true
-  },
-  "Sablednah/Guppy@v1.0.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.0.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.0.1": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.1.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.10.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.11.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.11.1": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.12.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.13.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.14.0": {
-   "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n33q7tu4qm2o",
-   "discord": "skipped: network added later",
-   "facebook": "https://www.facebook.com/662163423848348_1673154771262639",
-   "instagram": "instagram media 18092479127285838",
-   "mastodon": "https://dice.camp/@SableDnah/117673863834312163",
-   "threads": "threads post 18230786944339610",
-   "tumblr": "https://sablednah.tumblr.com/post/834205821925834752"
-  },
-  "Sablednah/LegendQuest-ReForged@v2.2.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.2.1": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.3.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.3.1": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.4.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.4.1": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.5.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.5.1": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.6.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.6.1": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.7.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.7.1": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.8.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.8.1": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.9.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-ReForged@v2.9.1": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-StoryTeller@v1.0.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-StoryTeller@v1.1.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-StoryTeller@v1.2.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-StoryTeller@v1.3.0": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-StoryTeller@v1.3.1": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-StoryTeller@v1.3.2": {
-   "seeded": true
-  },
-  "Sablednah/LegendQuest-StoryTeller@v1.4.0": {
-   "seeded": true
-  },
-  "Sablednah/MobHealth-NeoForge@v2.4.1": {
-   "seeded": true
-  },
-  "Sablednah/MobHealth-NeoForge@v2.5.0": {
-   "seeded": true
-  },
-  "Sablednah/MobHealth-NeoForge@v2.5.1": {
-   "seeded": true
-  },
-  "Sablednah/MobHealth-NeoForge@v2.5.2": {
-   "seeded": true
-  },
-  "Sablednah/MobHealth-NeoForge@v2.5.3": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.0.1": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.1.0": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.1.1": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.10.0": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.10.1": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.10.2": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.11.0": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.11.1": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.11.2": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.12.0": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.13.1": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.13.2": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.2.0": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.3.0": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.4.0": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.5.0": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.6.0": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.8.0": {
-   "seeded": true
-  },
-  "Sablednah/SableCraft-Standards@v1.9.0": {
-   "seeded": true
-  },
-  "Sablednah/WadCraft@v0.1.0": {
-   "seeded": true
-  },
-  "Sablednah/WadCraft@v0.1.1": {
-   "seeded": true
-  },
-  "Sablednah/WoodDye-NeoForge@v2.0.0": {
-   "seeded": true
-  },
-  "Sablednah/WoodDye-NeoForge@v3.0.0": {
-   "seeded": true
-  },
-  "Sablednah/WoodDye-NeoForge@v3.0.1": {
-   "seeded": true
-  },
-  "Sablednah/WoodDye-NeoForge@v3.0.2": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.0.0": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.1.0": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.1.1": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.10.0": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.10.1": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.2.0": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.3.0": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.4.0": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.4.1": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.5.0": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.5.1": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.6.0": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.6.1": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.6.2": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.6.3": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.6.4": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.7.0": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.8.0": {
-   "seeded": true
-  },
-  "Sablednah/ZombieMod@v3.9.0": {
-   "seeded": true
-  }
- },
- "seeded": [
-  "Sablednah/CityWorld-ReForged ^v(?=\\d)",
-  "Sablednah/CityWorld-ReForged ^lootlinker-",
-  "Sablednah/CityWorld-ReForged ^neutral-palette-",
-  "Sablednah/CityWorld-ReForged ^all-vanilla-structures-",
-  "Sablednah/CityWorld-Compass ^v(?=\\d)",
-  "Sablednah/CityWorld-Zoo ^v(?=\\d)",
-  "Sablednah/ZombieMod ^v(?=\\d)",
-  "Sablednah/LegendQuest-ReForged ^v(?=\\d)",
-  "Sablednah/LegendQuest-StoryTeller ^v(?=\\d)",
-  "Sablednah/CrawlSpace ^v(?=\\d)",
-  "Sablednah/WadCraft ^v(?=\\d)",
-  "Sablednah/SableCraft-Standards ^v(?=\\d)",
-  "Sablednah/Chronicler ^v(?=\\d)",
-  "Sablednah/Cast ^v(?=\\d)",
-  "Sablednah/Diorama ^v(?=\\d)",
-  "Sablednah/Factions-ReForged ^v(?=\\d)",
-  "Sablednah/MobHealth-NeoForge ^v(?=\\d)",
-  "Sablednah/WoodDye-NeoForge ^v(?=\\d)",
-  "Sablednah/ChatFilter-ReForged ^v(?=\\d)",
-  "Sablednah/Guppy ^v(?=\\d)"
- ]
+  "notes": {
+    "8ae64c5d645e": {
+      "facebook": "https://www.facebook.com/662163423848348_1679054744005975",
+      "link": "https://sablecraft.co.uk/opinionator/",
+      "text": "New on the site: Official or Opinion? - a quick animal-name quiz for your browser. Some animals have names that sound like reviews. Is that its real name, or just somebody's opinion? Ten animals a round, then dare a friend to beat your score.",
+      "when": "2026-11-30"
+    }
+  },
+  "releases": {
+    "Sablednah/Cast@v1.0.0": {
+      "seeded": true
+    },
+    "Sablednah/Cast@v1.1.0": {
+      "seeded": true
+    },
+    "Sablednah/Cast@v1.1.1": {
+      "seeded": true
+    },
+    "Sablednah/Cast@v1.2.0": {
+      "seeded": true
+    },
+    "Sablednah/Cast@v1.2.1": {
+      "seeded": true
+    },
+    "Sablednah/Cast@v1.2.2": {
+      "seeded": true
+    },
+    "Sablednah/Cast@v1.2.3": {
+      "seeded": true
+    },
+    "Sablednah/Cast@v1.2.4": {
+      "seeded": true
+    },
+    "Sablednah/ChatFilter-ReForged@v3.0.0": {
+      "seeded": true
+    },
+    "Sablednah/Chronicler@v1.0.0": {
+      "seeded": true
+    },
+    "Sablednah/Chronicler@v1.0.1": {
+      "seeded": true
+    },
+    "Sablednah/Chronicler@v1.1.0": {
+      "seeded": true
+    },
+    "Sablednah/Chronicler@v1.2.0": {
+      "seeded": true
+    },
+    "Sablednah/Chronicler@v1.2.1": {
+      "seeded": true
+    },
+    "Sablednah/Chronicler@v1.3.0": {
+      "seeded": true
+    },
+    "Sablednah/Chronicler@v1.3.1": {
+      "seeded": true
+    },
+    "Sablednah/Chronicler@v1.3.2": {
+      "seeded": true
+    },
+    "Sablednah/Chronicler@v1.3.3": {
+      "seeded": true
+    },
+    "Sablednah/Chronicler@v1.3.4": {
+      "seeded": true
+    },
+    "Sablednah/Chronicler@v1.3.5": {
+      "seeded": true
+    },
+    "Sablednah/Chronicler@v1.3.6": {
+      "seeded": true
+    },
+    "Sablednah/Chronicler@v1.3.7": {
+      "seeded": true
+    },
+    "Sablednah/Chronicler@v1.3.8": {
+      "seeded": true
+    },
+    "Sablednah/Chronicler@v1.3.9": {
+      "seeded": true
+    },
+    "Sablednah/Chronicler@v1.4.0": {
+      "seeded": true
+    },
+    "Sablednah/Chronicler@v1.5.0": {
+      "seeded": true
+    },
+    "Sablednah/Chronicler@v1.5.1": {
+      "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n2tpfrynga2i",
+      "discord": "skipped: network added later",
+      "facebook": "https://www.facebook.com/662163423848348_1669642241613892",
+      "instagram": "instagram media 18103000682560615",
+      "mastodon": "https://dice.camp/@SableDnah/117655792107458098",
+      "threads": "threads post 18112677395096656",
+      "tumblr": "https://sablednah.tumblr.com/post/833916674297184256"
+    },
+    "Sablednah/Chronicler@v1.6.0": {
+      "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n2yuhrpb3i2i",
+      "discord": "skipped: network added later",
+      "facebook": "https://www.facebook.com/662163423848348_1671903964721053",
+      "instagram": "instagram media 18150569950571277",
+      "mastodon": "https://dice.camp/@SableDnah/117667407329263442",
+      "threads": "threads post 17962422201275383",
+      "tumblr": "https://sablednah.tumblr.com/post/834102517665333248"
+    },
+    "Sablednah/CityWorld-Compass@v1.0.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-Cyberpunk@v1.0.0": {
+      "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n44mnwxc5z2l",
+      "discord": "https://discord.com/channels/1578066681471696926/1578072453492637887/1579660213550850154",
+      "facebook": "https://www.facebook.com/662163423848348_1687888636455919",
+      "instagram": "instagram media 18579291427079460",
+      "mastodon": "https://dice.camp/@SableDnah/117747922758891345",
+      "threads": "threads post 17952408357067798",
+      "tumblr": "https://sablednah.tumblr.com/post/835390765125566464"
+    },
+    "Sablednah/CityWorld-ReForged@all-vanilla-structures-1.0.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@lootlinker-1.0.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@neutral-palette-1.0.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v5.17.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v5.18.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v5.19.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v5.19.1": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.0.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.1.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.1.1": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.10.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.11.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.12.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.13.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.13.1": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.14.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.2.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.3.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.4.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.4.1": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.5.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.6.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.7.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.8.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.8.1": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.8.2": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v6.9.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v7.0.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v7.1.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v7.2.0": {
+      "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n2mkimdq2r2a",
+      "discord": "skipped: network added later",
+      "facebook": "https://www.facebook.com/662163423848348_1666629348581848",
+      "instagram": "instagram media 18113410037612104",
+      "mastodon": "https://dice.camp/@SableDnah/117639684875298347",
+      "threads": "threads post 18000721904828308",
+      "tumblr": "https://sablednah.tumblr.com/post/833658959047065600"
+    },
+    "Sablednah/CityWorld-ReForged@v7.2.1": {
+      "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n2tpepw5zz2r",
+      "discord": "skipped: network added later",
+      "facebook": "https://www.facebook.com/662163423848348_1669641698280613",
+      "instagram": "instagram media 18139699366637194",
+      "mastodon": "https://dice.camp/@SableDnah/117655789751284524",
+      "threads": "threads post 18170624449475721",
+      "tumblr": "https://sablednah.tumblr.com/post/833916636390146048"
+    },
+    "Sablednah/CityWorld-ReForged@v7.3.0": {
+      "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n2zsj2goq222",
+      "discord": "skipped: network added later",
+      "facebook": "https://www.facebook.com/662163423848348_1672270264684423",
+      "instagram": "instagram media 17926610481443940",
+      "mastodon": "https://dice.camp/@SableDnah/117669521164111965",
+      "threads": "threads post 17888229264511344",
+      "tumblr": "https://sablednah.tumblr.com/post/834136339033309184"
+    },
+    "Sablednah/CityWorld-ReForged@v7.3.1": {
+      "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n32wtfsu6b2f",
+      "discord": "skipped: network added later",
+      "facebook": "https://www.facebook.com/662163423848348_1672793961298720",
+      "instagram": "instagram media 17875245144647599",
+      "mastodon": "https://dice.camp/@SableDnah/117672077220364107",
+      "threads": "threads post 18135374224742895",
+      "tumblr": "https://sablednah.tumblr.com/post/834177235983466496"
+    },
+    "Sablednah/CityWorld-Zoo@v1.0.0": {
+      "seeded": true
+    },
+    "Sablednah/CrawlSpace@v0.1.0": {
+      "seeded": true
+    },
+    "Sablednah/CrawlSpace@v0.2.0": {
+      "seeded": true
+    },
+    "Sablednah/CrawlSpace@v1.0.0": {
+      "seeded": true
+    },
+    "Sablednah/CrawlSpace@v1.1.0": {
+      "seeded": true
+    },
+    "Sablednah/CrawlSpace@v1.2.0": {
+      "seeded": true
+    },
+    "Sablednah/CrawlSpace@v1.2.1": {
+      "seeded": true
+    },
+    "Sablednah/Diorama@v1.0.0": {
+      "seeded": true
+    },
+    "Sablednah/Diorama@v1.0.1": {
+      "seeded": true
+    },
+    "Sablednah/Diorama@v1.0.2": {
+      "seeded": true
+    },
+    "Sablednah/Factions-ReForged@v1.0.0": {
+      "seeded": true
+    },
+    "Sablednah/Factions-ReForged@v1.1.0": {
+      "seeded": true
+    },
+    "Sablednah/Factions-ReForged@v1.1.1": {
+      "seeded": true
+    },
+    "Sablednah/Factions-ReForged@v1.10.0": {
+      "seeded": true
+    },
+    "Sablednah/Factions-ReForged@v1.11.0": {
+      "seeded": true
+    },
+    "Sablednah/Factions-ReForged@v1.12.0": {
+      "seeded": true
+    },
+    "Sablednah/Factions-ReForged@v1.13.1": {
+      "seeded": true
+    },
+    "Sablednah/Factions-ReForged@v1.2.0": {
+      "seeded": true
+    },
+    "Sablednah/Factions-ReForged@v1.3.0": {
+      "seeded": true
+    },
+    "Sablednah/Factions-ReForged@v1.4.0": {
+      "seeded": true
+    },
+    "Sablednah/Factions-ReForged@v1.6.0": {
+      "seeded": true
+    },
+    "Sablednah/Factions-ReForged@v1.7.0": {
+      "seeded": true
+    },
+    "Sablednah/Factions-ReForged@v1.8.0": {
+      "seeded": true
+    },
+    "Sablednah/Factions-ReForged@v1.9.0": {
+      "seeded": true
+    },
+    "Sablednah/Factions-ReForged@v1.9.1": {
+      "seeded": true
+    },
+    "Sablednah/Factions-ReForged@v1.9.2": {
+      "seeded": true
+    },
+    "Sablednah/Guppy@v1.0.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.0.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.0.1": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.1.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.10.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.11.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.11.1": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.12.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.13.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.14.0": {
+      "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n33q7tu4qm2o",
+      "discord": "skipped: network added later",
+      "facebook": "https://www.facebook.com/662163423848348_1673154771262639",
+      "instagram": "instagram media 18092479127285838",
+      "mastodon": "https://dice.camp/@SableDnah/117673863834312163",
+      "threads": "threads post 18230786944339610",
+      "tumblr": "https://sablednah.tumblr.com/post/834205821925834752"
+    },
+    "Sablednah/LegendQuest-ReForged@v2.2.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.2.1": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.3.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.3.1": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.4.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.4.1": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.5.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.5.1": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.6.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.6.1": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.7.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.7.1": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.8.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.8.1": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.9.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-ReForged@v2.9.1": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-StoryTeller@v1.0.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-StoryTeller@v1.1.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-StoryTeller@v1.2.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-StoryTeller@v1.3.0": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-StoryTeller@v1.3.1": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-StoryTeller@v1.3.2": {
+      "seeded": true
+    },
+    "Sablednah/LegendQuest-StoryTeller@v1.4.0": {
+      "seeded": true
+    },
+    "Sablednah/MobHealth-NeoForge@v2.4.1": {
+      "seeded": true
+    },
+    "Sablednah/MobHealth-NeoForge@v2.5.0": {
+      "seeded": true
+    },
+    "Sablednah/MobHealth-NeoForge@v2.5.1": {
+      "seeded": true
+    },
+    "Sablednah/MobHealth-NeoForge@v2.5.2": {
+      "seeded": true
+    },
+    "Sablednah/MobHealth-NeoForge@v2.5.3": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.0.1": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.1.0": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.1.1": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.10.0": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.10.1": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.10.2": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.11.0": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.11.1": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.11.2": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.12.0": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.13.1": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.13.2": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.2.0": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.3.0": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.4.0": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.5.0": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.6.0": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.8.0": {
+      "seeded": true
+    },
+    "Sablednah/SableCraft-Standards@v1.9.0": {
+      "seeded": true
+    },
+    "Sablednah/WadCraft@v0.1.0": {
+      "seeded": true
+    },
+    "Sablednah/WadCraft@v0.1.1": {
+      "seeded": true
+    },
+    "Sablednah/WoodDye-NeoForge@v2.0.0": {
+      "seeded": true
+    },
+    "Sablednah/WoodDye-NeoForge@v3.0.0": {
+      "seeded": true
+    },
+    "Sablednah/WoodDye-NeoForge@v3.0.1": {
+      "seeded": true
+    },
+    "Sablednah/WoodDye-NeoForge@v3.0.2": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.0.0": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.1.0": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.1.1": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.10.0": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.10.1": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.2.0": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.3.0": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.4.0": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.4.1": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.5.0": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.5.1": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.6.0": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.6.1": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.6.2": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.6.3": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.6.4": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.7.0": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.8.0": {
+      "seeded": true
+    },
+    "Sablednah/ZombieMod@v3.9.0": {
+      "seeded": true
+    },
+    "Sablednah/CityWorld-ReForged@v7.4.0": {
+      "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n44mmqc2wd2j",
+      "discord": "https://discord.com/channels/1578066681471696926/1578072453492637887/1579660034760118426",
+      "facebook": "https://www.facebook.com/662163423848348_1687888119789304",
+      "instagram": "instagram media 18058302992805776",
+      "mastodon": "https://dice.camp/@SableDnah/117747920040490397",
+      "threads": "threads post 18039143603890190",
+      "tumblr": "https://sablednah.tumblr.com/post/835390721004584960"
+    }
+  },
+  "seeded": [
+    "Sablednah/CityWorld-ReForged ^v(?=\\d)",
+    "Sablednah/CityWorld-ReForged ^lootlinker-",
+    "Sablednah/CityWorld-ReForged ^neutral-palette-",
+    "Sablednah/CityWorld-ReForged ^all-vanilla-structures-",
+    "Sablednah/CityWorld-Compass ^v(?=\\d)",
+    "Sablednah/CityWorld-Zoo ^v(?=\\d)",
+    "Sablednah/ZombieMod ^v(?=\\d)",
+    "Sablednah/LegendQuest-ReForged ^v(?=\\d)",
+    "Sablednah/LegendQuest-StoryTeller ^v(?=\\d)",
+    "Sablednah/CrawlSpace ^v(?=\\d)",
+    "Sablednah/WadCraft ^v(?=\\d)",
+    "Sablednah/SableCraft-Standards ^v(?=\\d)",
+    "Sablednah/Chronicler ^v(?=\\d)",
+    "Sablednah/Cast ^v(?=\\d)",
+    "Sablednah/Diorama ^v(?=\\d)",
+    "Sablednah/Factions-ReForged ^v(?=\\d)",
+    "Sablednah/MobHealth-NeoForge ^v(?=\\d)",
+    "Sablednah/WoodDye-NeoForge ^v(?=\\d)",
+    "Sablednah/ChatFilter-ReForged ^v(?=\\d)",
+    "Sablednah/Guppy ^v(?=\\d)"
+  ]
 }
