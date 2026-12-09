@@ -266,6 +266,15 @@
    "threads": "threads post 18081027707753935",
    "tumblr": "https://sablednah.tumblr.com/post/835558125673250816"
   },
+  "Sablednah/CityWorld-Terrarium@v1.0.0": {
+   "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n4bfvduxoh2r",
+   "discord": "https://discord.com/channels/1578066681471696926/1578072453492637887/1580350299972042783",
+   "facebook": "https://www.facebook.com/662163423848348_1690090286235754",
+   "instagram": "instagram media 18044094698890677",
+   "mastodon": "https://dice.camp/@SableDnah/117758705393555062",
+   "threads": "threads post 18192504412410791",
+   "tumblr": "https://sablednah.tumblr.com/post/835563286650109952"
+  },
   "Sablednah/CityWorld-Zoo@v1.0.0": {
    "seeded": true
   },
@@ -618,6 +627,7 @@
   "Sablednah/WoodDye-NeoForge ^v(?=\\d)",
   "Sablednah/ChatFilter-ReForged ^v(?=\\d)",
   "Sablednah/Guppy ^v(?=\\d)",
-  "Sablednah/CityWorld-Cyberpunk ^v(?=\\d)"
+  "Sablednah/CityWorld-Cyberpunk ^v(?=\\d)",
+  "Sablednah/CityWorld-Terrarium ^v(?=\\d)"
  ]
 }
