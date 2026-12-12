@@ -125,6 +125,18 @@
    "threads": "threads post 17952408357067798",
    "tumblr": "https://sablednah.tumblr.com/post/835390765125566464"
   },
+  "Sablednah/CityWorld-Cyberpunk@v1.0.1": {
+   "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n4gs33wmhq2h",
+   "discord": "https://discord.com/channels/1578066681471696926/1578072453492637887/1581125700558135306",
+   "facebook": "https://www.facebook.com/662163423848348_1692590379319078",
+   "instagram": "instagram media 18657505384010235",
+   "mastodon": "https://dice.camp/@SableDnah/117770821471324758",
+   "threads": {
+    "error": "POST https://graph.threads.net/v1.0/me/threads_publish -> HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17996340975111521 cannot be found.\",\"error_user_title\":\"M",
+    "failed": 1
+   },
+   "tumblr": "https://sablednah.tumblr.com/post/835757144035950592"
+  },
   "Sablednah/CityWorld-ReForged@all-vanilla-structures-1.0.0": {
    "seeded": true
   },
