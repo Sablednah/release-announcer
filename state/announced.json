@@ -174,10 +174,7 @@
    "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n4rjid7iyy2q",
    "discord": "https://discord.com/channels/1578066681471696926/1578072453492637887/1582672294432612404",
    "facebook": "https://www.facebook.com/662163423848348_1697571478820968",
-   "instagram": {
-    "error": "POST https://graph.facebook.com/v23.0/17841400002553033/media_publish -> HTTP 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"The media is not ready to be published. Please wait a moment.\",\"error_",
-    "failed": 1
-   },
+   "instagram": "instagram media 18662814484061398",
    "mastodon": "https://dice.camp/@SableDnah/117794987023083359",
    "threads": "threads post 17882942718564257",
    "tumblr": "https://sablednah.tumblr.com/post/836143792570728448"
