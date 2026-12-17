@@ -66,6 +66,19 @@ def http(method, url, *, headers=None, data=None, json_body=None, form=None, raw
     return json.loads(out) if out else {}
 
 
+def multipart(fields, files):
+    """A multipart/form-data body: fields {name: value}, files {name: (filename, content_type, bytes)}."""
+    boundary = "----announce" + hashlib.sha1(os.urandom(16)).hexdigest()
+    out = []
+    for k, v in fields.items():
+        out.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
+    for k, (fname, ctype, data) in files.items():
+        out.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"; filename="{fname}"\r\n'
+                   f'Content-Type: {ctype}\r\n\r\n'.encode() + data + b"\r\n")
+    out.append(f"--{boundary}--\r\n".encode())
+    return b"".join(out), f"multipart/form-data; boundary={boundary}"
+
+
 # ---------------------------------------------------------------- OAuth 1.0a (Tumblr)
 
 def _pct(s):
@@ -202,11 +215,27 @@ def mastodon(post, dry):
         instance = "https://" + instance
     text = compose(post, 500, x_length)
     if dry:
-        print(f"  [mastodon] {x_length(text)} chars on {instance}\n{indent(text)}")
+        print(f"  [mastodon] {x_length(text)} chars on {instance}, image {post['image'] or '-'}\n{indent(text)}")
         return "dry-run"
+    auth = {"Authorization": f"Bearer {token}"}
+    form = [("status", text), ("visibility", "public"), ("language", "en")]
+    # The picture is uploaded, not left to a link card: Mastodon builds a card by fetching the page itself, and
+    # CurseForge turns those fetches away, so the posts had none. Without the picture the post still goes out.
+    if post["image"]:
+        try:
+            body, ctype = multipart({"description": post["title"]},
+                                    {"file": ("image.jpg", "image/jpeg", http("GET", post["image"], raw=True))})
+            media = http("POST", f"{instance}/api/v2/media", data=body, headers={**auth, "Content-Type": ctype})
+            for _ in range(15):    # HTTP 202: still processing, and a status naming it would be refused
+                if media.get("url"):
+                    break
+                time.sleep(2)
+                media = http("GET", f"{instance}/api/v1/media/{media['id']}", headers=auth)
+            form.append(("media_ids[]", media["id"]))
+        except (HttpError, KeyError) as e:
+            print(f"  [mastodon] no picture: {e}")
     key = hashlib.sha256(f"{post['repo']}@{post['tag']}".encode()).hexdigest()   # a retry can never double-post
-    r = http("POST", f"{instance}/api/v1/statuses", form={"status": text, "visibility": "public", "language": "en"},
-             headers={"Authorization": f"Bearer {token}", "Idempotency-Key": key})
+    r = http("POST", f"{instance}/api/v1/statuses", form=form, headers={**auth, "Idempotency-Key": key})
     return r.get("url") or True
 
 
@@ -676,7 +705,15 @@ def cmd_verify():
             return "(not set up)"
         inst = inst if inst.startswith("http") else "https://" + inst
         a = http("GET", f"{inst}/api/v1/accounts/verify_credentials", headers={"Authorization": f"Bearer {tok}"})
-        return f"@{a['acct']} on {inst}"
+        try:
+            scopes = http("GET", f"{inst}/api/v1/apps/verify_credentials",
+                          headers={"Authorization": f"Bearer {tok}"}).get("scopes") or []
+        except HttpError:
+            scopes = []
+        note = ""
+        if scopes and not {"write", "write:media"} & set(scopes):
+            note = "  !! the token cannot upload pictures: it needs write:media"
+        return f"@{a['acct']} on {inst}, scopes {' '.join(scopes) or 'not reported'}{note}"
 
     def tu():
         keys = [env(k) for k in ("TUMBLR_CONSUMER_KEY", "TUMBLR_CONSUMER_SECRET", "TUMBLR_TOKEN", "TUMBLR_TOKEN_SECRET")]
