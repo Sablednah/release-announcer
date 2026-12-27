@@ -379,14 +379,8 @@
   "Sablednah/CityWorld-ReForged@v8.1.0": {
    "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n5mpvaabgz2d",
    "discord": "https://discord.com/channels/1578066681471696926/1578072453492637887/1586592217378594940",
-   "facebook": {
-    "error": "POST https://graph.facebook.com/v23.0/662163423848348/feed -> HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_su",
-    "failed": 2
-   },
-   "instagram": {
-    "error": "POST https://graph.facebook.com/v23.0/17841400002553033/media -> HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error",
-    "failed": 2
-   },
+   "facebook": "gave up: POST https://graph.facebook.com/v23.0/662163423848348/feed -> HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or ",
+   "instagram": "gave up: POST https://graph.facebook.com/v23.0/17841400002553033/media -> HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password ",
    "mastodon": "https://dice.camp/@SableDnah/117856236411026259",
    "threads": "threads post 18022255727956161",
    "tumblr": "https://sablednah.tumblr.com/post/837123782913212416"
