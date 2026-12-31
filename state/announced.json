@@ -154,6 +154,21 @@
    "threads": "threads post 18122639474087770",
    "tumblr": "https://sablednah.tumblr.com/post/835757144035950592"
   },
+  "Sablednah/CityWorld-Cyberpunk@v1.1.0": {
+   "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n5yrof6ush2t",
+   "discord": "https://discord.com/channels/1578066681471696926/1578072453492637887/1588329653121323018",
+   "facebook": {
+    "error": "POST https://graph.facebook.com/v23.0/662163423848348/feed -> HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_su",
+    "failed": 1
+   },
+   "instagram": {
+    "error": "POST https://graph.facebook.com/v23.0/17841400002553033/media -> HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error",
+    "failed": 1
+   },
+   "mastodon": "https://dice.camp/@SableDnah/117883383633516294",
+   "threads": "threads post 18084868505743171",
+   "tumblr": "https://sablednah.tumblr.com/post/837558138497646592"
+  },
   "Sablednah/CityWorld-ReForged@all-vanilla-structures-1.0.0": {
    "seeded": true
   },
