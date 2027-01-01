@@ -417,15 +417,10 @@
   },
   "Sablednah/CityWorld-ReForged@v8.2.1": {
    "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n62erdbs2x23",
+   "card": "2027-01-01T15:16:52Z 02-giant-flowers-downtown.jpg",
    "discord": "https://discord.com/channels/1578066681471696926/1578072453492637887/1588559741964259600",
-   "facebook": {
-    "error": "POST https://graph.facebook.com/v23.0/662163423848348/feed -> HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_su",
-    "failed": 1
-   },
-   "instagram": {
-    "error": "POST https://graph.facebook.com/v23.0/17841400002553033/media -> HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error",
-    "failed": 1
-   },
+   "facebook": "https://www.facebook.com/662163423848348_1718993230012126",
+   "instagram": "instagram media 18102408845695283",
    "mastodon": "https://dice.camp/@SableDnah/117886978920875174",
    "threads": "threads post 18040368779885324",
    "tumblr": "https://sablednah.tumblr.com/post/837615663053946880"
