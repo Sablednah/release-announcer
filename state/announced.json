@@ -166,9 +166,10 @@
   },
   "Sablednah/CityWorld-Cyberpunk@v1.1.0": {
    "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n5yrof6ush2t",
+   "card": "2027-01-01T15:16:20Z 01-market-street-truck.jpg",
    "discord": "https://discord.com/channels/1578066681471696926/1578072453492637887/1588329653121323018",
-   "facebook": "gave up: POST https://graph.facebook.com/v23.0/662163423848348/feed -> HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or ",
-   "instagram": "gave up: POST https://graph.facebook.com/v23.0/17841400002553033/media -> HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password ",
+   "facebook": "https://www.facebook.com/662163423848348_1718992866678829",
+   "instagram": "instagram media 17973484683210577",
    "mastodon": "https://dice.camp/@SableDnah/117883383633516294",
    "threads": "threads post 18084868505743171",
    "tumblr": "https://sablednah.tumblr.com/post/837558138497646592"
