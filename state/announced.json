@@ -406,9 +406,10 @@
   },
   "Sablednah/CityWorld-ReForged@v8.2.0": {
    "bluesky": "https://bsky.app/profile/sablednah.bsky.social/post/3n5yrh3gz5o2v",
+   "card": "2027-01-01T15:15:20Z 01-highrise-district-in-golden-hour.jpg",
    "discord": "https://discord.com/channels/1578066681471696926/1578072453492637887/1588328622979285134",
-   "facebook": "gave up: POST https://graph.facebook.com/v23.0/662163423848348/feed -> HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or ",
-   "instagram": "gave up: POST https://graph.facebook.com/v23.0/17841400002553033/media -> HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password ",
+   "facebook": "https://www.facebook.com/662163423848348_1718992120012237",
+   "instagram": "instagram media 17905313517682217",
    "mastodon": "https://dice.camp/@SableDnah/117883367554116075",
    "threads": "threads post 18007552428001524",
    "tumblr": "https://sablednah.tumblr.com/post/837557881289195520"
