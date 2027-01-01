@@ -153,9 +153,28 @@ def post_for(rule, release):
     return {
         "repo": rule["repo"], "tag": tag, "title": title, "headline": headline,
         "link": rule.get("link") or release["html_url"], "release_url": release["html_url"],
-        "hashtags": rule.get("hashtags", []), "image": rule.get("image", ""),
+        "hashtags": rule.get("hashtags", []), "image": rule.get("image", ""), "cards": rule.get("cards", ""),
         "networks": rule.get("networks", NETWORKS),
     }
+
+
+def deal(post, record, state):
+    """Give the release one of its project's pictures (`cards`: a folder with wide/ and tall/), the one used longest
+    ago, so that the feeds are not a wall of one picture. It is remembered in the record as "<when> <file>": a
+    retry keeps its picture. Instagram gets the tall one."""
+    waiting = [n for n in post["networks"] if not (isinstance(record.get(n), str) or record.get(n) is True)]
+    if not post["cards"] or not waiting:                 # the schedule also walks over releases that are done
+        return
+    names = sorted(n for n in os.listdir(os.path.join(HERE, post["cards"], "wide")) if n.endswith(".jpg"))
+    had = record.get("card", "").split(" ")[-1]
+    if had not in names:
+        used = {}
+        for v in sorted(r["card"] for r in state["releases"].values() if r.get("card")):
+            used[v.split(" ")[-1]] = v                   # the last time each was used
+        had = min(names, key=lambda n: (used.get(n, ""), n))
+        record["card"] = f"{datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')} {had}"
+    post["image"] = asset_url(f"{post['cards']}/wide/{had}")
+    post["tall"] = asset_url(f"{post['cards']}/tall/{had}")
 
 
 # ---------------------------------------------------------------- networks
@@ -302,18 +321,19 @@ def instagram(post, dry):
         if not dry:
             return None
         print("  (no credentials yet: preview only)")
-    if not post["image"]:
+    image = post.get("tall") or post["image"]
+    if not image:
         print("  [instagram] skipped: this project has no image, and Instagram posts must have one")
         return "skipped: no image"
     text = compose(post, 2200)          # links in a caption are not clickable, but the address still helps
     if dry:
-        print(f"  [instagram] image {post['image']}\n{indent(text)}")
+        print(f"  [instagram] image {image}\n{indent(text)}")
         return "dry-run"
     # Instagram-login ("Unified login") tokens start IG... and use graph.instagram.com; a Facebook-login token
     # (EAA..., the Page's) works on graph.facebook.com with the Instagram account linked to that Page.
     host = "graph.facebook.com" if token.startswith("EAA") else "graph.instagram.com"
     base = f"https://{host}/{env('META_GRAPH_VERSION', 'v23.0')}"
-    pid = _meta_publish(base, user, token, {"image_url": post["image"], "caption": text}, "instagram")
+    pid = _meta_publish(base, user, token, {"image_url": image, "caption": text}, "instagram")
     return f"instagram media {pid}"
 
 
@@ -483,6 +503,7 @@ def cmd_check(dry, seed_only=False):
             if not fresh:                            # a network added since this release went out gets no back catalogue
                 for n in post["networks"]:
                     rec.setdefault(n, "skipped: network added later")
+            deal(post, rec, st)
             gave_up = announce(post, rec, dry)
             if not dry:
                 st["releases"][rk] = rec
@@ -515,6 +536,7 @@ def cmd_post(repo, tag, dry, only, text):
     # by hand means "try again": a network skipped for want of keys, failed or given up on gets another go
     for k in [k for k, v in rec.items() if isinstance(v, dict) or (isinstance(v, str) and v.startswith(("skipped", "gave up")))]:
         del rec[k]
+    deal(post, rec, st)
     announce(post, rec, dry, only)
     if not dry:
         st["releases"][rk] = rec

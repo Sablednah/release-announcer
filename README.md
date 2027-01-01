@@ -25,6 +25,9 @@ One entry in `projects.json`:
 - `name`: put in front of the release title when the title doesn't already say it.
 - `link`: where the post points (default: the GitHub release page).
 - `image`: a public JPEG URL. Instagram needs one; Bluesky and Tumblr show it.
+- `cards`, in place of `image`: a folder of pictures (`images/cards/cityworld`), so that each release gets another one: the
+  one used longest ago. `wide/` is for Bluesky, Mastodon and Tumblr, `tall/` (the same file names) for Instagram. They are
+  drawn by `images/cards/make.py`: add a screenshot to its list and run it. Facebook shows the link's own preview.
 - Optional: `template` (default `New release: {title}`; also `{name}`, `{version}`, `{tag}`) and `networks` (a list,
   to post a project to only some).
 
